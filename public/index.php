@@ -317,9 +317,9 @@ a{color:inherit}
       $serviceImgs = [
         "https://images.pexels.com/photos/6235101/pexels-photo-6235101.jpeg?auto=compress&cs=tinysrgb&w=1200",
         "https://images.pexels.com/photos/6816866/pexels-photo-6816866.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "https://images.pexels.com/photos/6568509/pexels-photo-6568509.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/6816861/pexels-photo-6816861.jpeg?auto=compress&cs=tinysrgb&w=1200",
         "https://images.pexels.com/photos/6816859/pexels-photo-6816859.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "https://images.pexels.com/photos/6816867/pexels-photo-6816867.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/6816860/pexels-photo-6816860.jpeg?auto=compress&cs=tinysrgb&w=1200",
         "https://images.pexels.com/photos/6816864/pexels-photo-6816864.jpeg?auto=compress&cs=tinysrgb&w=1200"
       ];
       ?>
@@ -369,10 +369,10 @@ a{color:inherit}
       $productImgs = [
         "https://images.pexels.com/photos/5732479/pexels-photo-5732479.jpeg?auto=compress&cs=tinysrgb&w=1200",
         "https://images.pexels.com/photos/6568946/pexels-photo-6568946.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "https://images.pexels.com/photos/6568508/pexels-photo-6568508.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/6235233/pexels-photo-6235233.jpeg?auto=compress&cs=tinysrgb&w=1200",
         "https://images.pexels.com/photos/6568484/pexels-photo-6568484.jpeg?auto=compress&cs=tinysrgb&w=1200",
         "https://images.pexels.com/photos/5732480/pexels-photo-5732480.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "https://images.pexels.com/photos/6568507/pexels-photo-6568507.jpeg?auto=compress&cs=tinysrgb&w=1200"
+        "https://images.pexels.com/photos/4587998/pexels-photo-4587998.jpeg?auto=compress&cs=tinysrgb&w=1200"
       ];
       ?>
 
